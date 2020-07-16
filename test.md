@@ -1,1 +1,0 @@
-juniorhero bugcrowd
